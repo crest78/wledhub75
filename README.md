@@ -140,7 +140,10 @@ Les réglages d'origine de ton fork `crest78/WLED-MM` ne pouvaient pas marcher :
 l'environnement `esp32s3dev_16MB_PSRAM_opi` n'existe pas dans WLED-MM, et WLED-MM ne
 connaît pas `SEENGREAT_V2_S3_PINOUT` (les dalles auraient été pilotées sur les broches
 par défaut 1, 2, 42…). Une PR sur ce fork ajoute le brochage et un environnement
-correct, si tu veux essayer WLED-MM (sans le usermod Claudy).
+correct (`esp32s3_seengreat_v2`, basé sur `esp32S3_16MB_PSRAM_M_HUB75`), si tu
+veux essayer WLED-MM (sans le usermod Claudy). Dans WLED-MM, les réglages LED sont
+un peu différents : type **Hub75Matrix 64x64**, longueur de chaîne **3**,
+« Reversed » décoché, puis 2D Configuration en 192 × 64 comme ci-dessus.
 
 ## Retour en arrière
 
