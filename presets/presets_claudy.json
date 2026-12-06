@@ -1,0 +1,377 @@
+{
+ "0": {},
+ "1": {
+  "n": "Claudy 1 neutre",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 174,
+    "sx": 90,
+    "ix": 128,
+    "pal": 50
+   }
+  ]
+ },
+ "2": {
+  "n": "Claudy 2 content",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 175,
+    "sx": 140,
+    "ix": 160,
+    "pal": 11
+   }
+  ]
+ },
+ "3": {
+  "n": "Claudy 3 triste",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 165,
+    "sx": 50,
+    "ix": 128,
+    "pal": 9
+   }
+  ]
+ },
+ "4": {
+  "n": "Claudy 4 fache",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 149,
+    "sx": 220,
+    "ix": 200,
+    "pal": 35
+   }
+  ]
+ },
+ "5": {
+  "n": "Claudy 5 surpris",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 167,
+    "sx": 200,
+    "ix": 200,
+    "pal": 6
+   }
+  ]
+ },
+ "6": {
+  "n": "Claudy 6 endormi",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 176,
+    "sx": 30,
+    "ix": 60,
+    "pal": 9
+   }
+  ],
+  "bri": 12
+ },
+ "7": {
+  "n": "Claudy 7 curieux",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 172,
+    "sx": 160,
+    "ix": 128,
+    "pal": 6
+   }
+  ]
+ },
+ "11": {
+  "n": "Scene 1 horloge",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 122,
+    "sx": 128,
+    "ix": 128,
+    "pal": 0,
+    "col": [
+     [
+      0,
+      200,
+      255
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": "#HHMM0",
+    "c1": 0,
+    "c2": 255,
+    "c3": 16
+   }
+  ]
+ },
+ "12": {
+  "n": "Scene 2 aquarium",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 154,
+    "sx": 80,
+    "ix": 128,
+    "pal": 9
+   }
+  ]
+ },
+ "13": {
+  "n": "Scene 3 jeu",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 121,
+    "sx": 150,
+    "ix": 64,
+    "pal": 6
+   }
+  ]
+ },
+ "14": {
+  "n": "Scene 4 message",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 122,
+    "sx": 160,
+    "ix": 128,
+    "pal": 0,
+    "col": [
+     [
+      255,
+      200,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": "Bonjour !",
+    "c1": 0,
+    "c2": 255,
+    "c3": 16
+   }
+  ]
+ },
+ "15": {
+  "n": "Scene 5 fete",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 89,
+    "sx": 170,
+    "ix": 180,
+    "pal": 6
+   }
+  ]
+ },
+ "16": {
+  "n": "Scene 6 auto",
+  "on": true,
+  "playlist": {
+   "ps": [
+    1,
+    11,
+    12,
+    2
+   ],
+   "dur": [
+    600,
+    300,
+    600,
+    600
+   ],
+   "transition": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "repeat": 0,
+   "end": 0
+  }
+ },
+ "21": {
+  "n": "Fete 1 Noel",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 80,
+    "sx": 120,
+    "ix": 180,
+    "pal": 31
+   }
+  ]
+ },
+ "22": {
+  "n": "Fete 2 Saint-Nicolas",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 43,
+    "sx": 120,
+    "ix": 120,
+    "pal": 39
+   }
+  ]
+ },
+ "23": {
+  "n": "Fete 3 Nouvel an",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 42,
+    "sx": 200,
+    "ix": 200,
+    "pal": 6
+   }
+  ]
+ },
+ "24": {
+  "n": "Fete 4 Saint-Valentin",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 100,
+    "sx": 120,
+    "ix": 128,
+    "pal": 41,
+    "col": [
+     [
+      255,
+      0,
+      60
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "25": {
+  "n": "Fete 5 Halloween",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 149,
+    "sx": 160,
+    "ix": 160,
+    "pal": 44
+   }
+  ]
+ },
+ "26": {
+  "n": "Fete 6 Anniversaire",
+  "on": true,
+  "transition": 7,
+  "mainseg": 0,
+  "seg": [
+   {
+    "id": 0,
+    "on": true,
+    "fx": 89,
+    "sx": 180,
+    "ix": 200,
+    "pal": 11
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "claudy_humeur",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}
