@@ -152,8 +152,8 @@ class ClaudyHumeur : public Usermod {
       }
 
       // Autres messages de Claudy (synchro des yeux 0xC2, animations 0xC3,
-      // télécommande 0xC5/0xC6, parole 0xC8) : pas pour le panneau.
-      if (magic >= 0xC1 && magic <= 0xC8) return true;
+      // télécommande 0xC5/0xC6, parole 0xC8, style 0xC9) : pas pour le panneau.
+      if (magic >= 0xC1 && magic <= 0xC9) return true;
       return false;   // le reste (ex. télécommande WiZmote) continue vers WLED
     }
 

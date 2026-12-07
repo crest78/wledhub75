@@ -13,7 +13,7 @@
 //   github.com/crest78/dalle-led-    firmware/commun/   (panneau LED)
 // Après une modification, recopie-le dans l'autre dépôt (dalle-led- : outils/synchro_commun.sh)
 // et augmente CLAUDY_MESSAGES_REVISION. Chaque carte l'affiche au démarrage.
-#define CLAUDY_MESSAGES_REVISION 3
+#define CLAUDY_MESSAGES_REVISION 5
 
 #define CLAUDY_MSG_MAGIC    0xC1   // octet de reconnaissance
 #define CLAUDY_MSG_VERSION  1
@@ -116,7 +116,7 @@ struct __attribute__((packed)) ClaudyAnimationMsg {
 // envoient aussi ce message pour que l'œil gauche réagisse.
 // ---------------------------------------------------------------------
 #define CLAUDY_SYNC_MAGIC    0xC2
-#define CLAUDY_SYNC_VERSION  4
+#define CLAUDY_SYNC_VERSION  5
 
 struct __attribute__((packed)) ClaudyYeuxSync {
   uint8_t magic;        // CLAUDY_SYNC_MAGIC
@@ -137,6 +137,7 @@ struct __attribute__((packed)) ClaudyYeuxSync {
   int8_t  doigtY;
   uint8_t gesteSeq;     // +1 à chaque geste (glissé, appui long) sur l'œil source
   uint8_t geste;        // ClaudyGeste
+  uint8_t style;        // style du visage (styles_visage.h), choisi par le meneur
 };
 
 enum ClaudyGeste : uint8_t {
@@ -147,6 +148,24 @@ enum ClaudyGeste : uint8_t {
   GESTE_GLISSE_DROITE,
   GESTE_APPUI_LONG,     // un câlin : yeux en cœur
   GESTE_CERCLE,         // tourner le doigt en rond : tournis
+  GESTE_STYLE_SUIVANT,  // glisser sur la bouche : style de visage suivant
+  GESTE_STYLE_PRECEDENT,
+};
+
+// ---------------------------------------------------------------------
+// Style du visage (yeux + bouche), voir styles_visage.h
+// Envoyé par la télécommande ou le cerveau ; l'œil gauche l'applique et le
+// transmet à l'œil droit et à la bouche dans ClaudyYeuxSync.
+// ---------------------------------------------------------------------
+#define CLAUDY_STYLE_MAGIC    0xC9
+#define CLAUDY_STYLE_VERSION  1
+#define CLAUDY_STYLE_SUIVANT   0xFF
+#define CLAUDY_STYLE_PRECEDENT 0xFE
+
+struct __attribute__((packed)) ClaudyStyleMsg {
+  uint8_t magic;        // CLAUDY_STYLE_MAGIC
+  uint8_t version;      // CLAUDY_STYLE_VERSION
+  uint8_t style;        // numéro du style, ou CLAUDY_STYLE_SUIVANT / CLAUDY_STYLE_PRECEDENT
 };
 
 // ---------------------------------------------------------------------
@@ -276,6 +295,8 @@ struct __attribute__((packed)) ClaudyParoleMsg {
 
 // Canal Wi-Fi utilisé par ESP-NOW. Tous les ESP32 doivent être sur le même.
 // Si la bouche se connecte plus tard à une box Wi-Fi, mettre ici le canal de la box.
+// Révision 5 : canal 11 = celui de la box de matt (la bouche s'y connecte pour
+// prévenir les dalles WLED). Si la box change de canal, changer ici et reflasher tout.
 #ifndef CLAUDY_CANAL_ESPNOW
-#define CLAUDY_CANAL_ESPNOW 1
+#define CLAUDY_CANAL_ESPNOW 11
 #endif
