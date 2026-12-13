@@ -113,11 +113,11 @@ Claudy-robot) et applique des presets :
   effet « jeu »).
 * **Info** (le bouton ⓘ de WLED) affiche le nombre de messages de Claudy reçus.
 * `usermods/claudy_humeur/claudy_messages.h` est une **copie** : la référence est
-  `firmware/commun/` de Claudy-robot (`CLAUDY_MESSAGES_REVISION` 3). Si le format
+  `firmware/commun/` de Claudy-robot (`CLAUDY_MESSAGES_REVISION` 5). Si le format
   humeur (0xC1), heure (0xC4) ou panneau (0xC7) change là-bas, recopie-le ici.
 
 **Le canal Wi-Fi, point important.** Tous les ESP32 de Claudy parlent ESP-NOW sur
-le canal `CLAUDY_CANAL_ESPNOW` (**1** par défaut). Si WLED est connecté à ta box,
+le canal `CLAUDY_CANAL_ESPNOW` (**11** depuis la révision 5 : le canal de la box). Si WLED est connecté à ta box,
 ESP-NOW utilise le canal de la box. Trois solutions :
 
 1. régler la box sur le **canal 1** (le plus simple) ;
