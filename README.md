@@ -98,7 +98,7 @@ Claudy-robot) et applique des presets :
 |---|---|
 | humeur neutre, content, triste, fâché, surpris, endormi, curieux | **1** à **7** |
 | scène horloge, aquarium, jeu, message, fête, auto | **11** à **16** |
-| fête Noël, Saint-Nicolas, Nouvel an, Saint-Valentin, Halloween, anniversaire | **21** à **26** |
+| fête Saint-Nicolas, Nouvel an, Saint-Valentin, Halloween, anniversaire | **22** à **26** |
 | scène « message » | preset 14, puis le texte reçu défile (effet Scrolling Text) |
 | luminosité (dans le message d'humeur) | luminosité de WLED |
 | heure (télécommande) | heure de WLED, si elle n'a pas déjà mieux (NTP) |
