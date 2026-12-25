@@ -261,22 +261,6 @@
    "end": 0
   }
  },
- "21": {
-  "n": "Fete 1 Noel",
-  "on": true,
-  "transition": 7,
-  "mainseg": 0,
-  "seg": [
-   {
-    "id": 0,
-    "on": true,
-    "fx": 80,
-    "sx": 120,
-    "ix": 180,
-    "pal": 31
-   }
-  ]
- },
  "22": {
   "n": "Fete 2 Saint-Nicolas",
   "on": true,
